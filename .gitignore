@@ -1,0 +1,15 @@
+# Segredos
+.env*
+!.env.example
+
+# Fontes originais recebidas (binários com contatos internos; ficam só locais)
+/*.pdf
+/*.docx
+/*.xlsx
+
+# Evidências podem conter dado assistencial
+evidencias/*
+!evidencias/.gitkeep
+
+# Sistema
+.DS_Store
